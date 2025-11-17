@@ -1,0 +1,132 @@
+.Image img{
+    width: 300px;
+    height: 290px;
+    left: 200px;
+    border-radius: 100%; width: 150px; height: 180px;
+    margin-left: 10px;
+    margin-top: 60px;
+}
+.Content h2{
+    color: yellow;
+}
+.Content h3{
+    color:white;
+}
+.yellow-line {
+    border: none;
+    border-top: 4px solid yellow;
+    width: 250px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    margin-top: -15px;
+}
+.Content h5{
+    color: white;
+    margin-top: 0px;
+}
+.Id_Card_1 {
+    display: flex;
+    border-style: solid;
+    border-color: white;
+    height:320px;
+    width: 720px;
+    margin:150px 05px;
+    border-top-left-radius: 130px;
+    border-bottom-left-radius: 130px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-left: 5px;
+    
+}
+.Content table tr td img{
+    height: 20px;
+    width: 20px;
+}
+.line{
+    width: 5px;
+    height:230px;
+    background-color:green;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+.Contact img{
+    width: 20px;
+    height: 20px;
+    margin-left: 50px;
+}
+.Contact table tr td h6{
+    color: white;
+}
+.Contact{
+    margin-left: -30px;
+}
+.Content{
+    margin-left: 10px;
+}
+.Main_Card{
+    display: flex;
+}
+.Image_1 img{
+    border-radius: 100%; width: 150px; height: 180px;
+    margin-top: 10px;
+}
+.Image_1 h2{
+    text-align: center;
+    color:yellow;
+}
+.Image_1 h3{
+    text-align: center;
+    color: white;
+    margin-top: -20px;
+}
+.Id_Card_2{
+    border-style: solid;
+    border-color: white;
+    border-width: 2px;
+    margin-left: 40px;
+    height: 450px;
+    margin-top: 100px;
+    border-radius: 50px;
+}
+.Image_1 h5{
+    color:white;
+    margin-right: 10px;
+    margin-left: 10px;
+    
+
+}
+
+.Image_1 table tr td img{
+    height: 20px;
+    width: 20px;
+}
+.Image_1 table{
+    margin:-10px;
+}
+.Contact_1 table tr td img{
+    margin: 50px 0px;
+    width: 20px;
+    height: 20px;
+    margin-left: 50px;
+}
+.Contact_1{
+    display: flex;
+    margin-left: 10px;
+
+}
+.Contact_1 h6{
+    color: white;
+}
+.Border_Line{
+    border: none;
+    border-top: 4px solid yellow;
+    width: 450px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: -15px;
+
+
+}
