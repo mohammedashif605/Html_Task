@@ -1,0 +1,189 @@
+
+body{
+    background-image: url(./Image/Travel.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.Main{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    
+}
+.Moutain_Card{
+    border-style: solid;
+    border-color: black;
+    border-width: 0px;
+    height: 450px;
+    width: 280px;
+    margin: 50px 50px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px gray;
+    background-color: white;
+
+}
+.Moutain_Card img{
+    height: 150px;
+    width: 280px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+
+}
+.Moutain_Card h1{
+    margin-top: -20px;
+}
+.Moutain_Card h4{
+    margin: -08px 10px;
+    color:black;
+    opacity: 0.8;
+}
+.Footer h5{
+    margin-left: 0px;
+    margin-top: 10px
+}
+.First_Footer{
+    margin:40px;
+}
+.Moutain_Card .Footer{
+    display: flex;
+    margin-top: 20px;
+    background-color:#FF006E;
+    height: 96px;
+    border-bottom-left-radius:  20px;
+    border-bottom-right-radius:  20px;
+    justify-content: center;
+    border-top: 50px;
+    margin-top: 45px;
+}
+.Second_Footer{
+    margin:40px;
+    margin-left: -10px;
+}
+.Third_Footer{
+    margin:40px 30px;
+    margin-left: -10px;
+}
+.Footer h4,h5{
+    color: white;
+}
+.Line{
+    width: 100px;
+    height: 80px;
+    background-color: black;
+}
+/* Desert */
+.Desert_Card{
+    border-style: solid;
+    border-color: black;
+    border-width: 0px;
+    height: 450px;
+    width: 280px;
+    margin: 50px 50px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px gray;
+    background-color: white;
+
+}
+.Desert_Card img{
+    height: 150px;
+    width: 280px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+
+}
+.Desert_Card h1{
+    margin-top: -20px;
+}
+.Desert_Card h4{
+    margin: -08px 10px;
+    color:black;
+    opacity: 0.8;
+}
+.Footer h5{
+    margin-left: 0px;
+    margin-top: 10px
+}
+.First_Footer{
+    margin:40px;
+}
+.Desert_Card .Footer{
+    display: flex;
+    margin-top: 20px;
+    background-color:orange;
+    height: 96px;
+    border-bottom-left-radius:  20px;
+    border-bottom-right-radius:  20px;
+    justify-content: center;
+    border-top: 50px;
+    margin-top: 45px;
+}
+.Second_Footer{
+    margin:40px;
+    margin-left: -10px;
+}
+.Third_Footer{
+    margin:40px 30px;
+    margin-left: -10px;
+}
+.Footer h4,h5{
+    color: white;
+}
+
+/* Forest */
+.Forest_Card{
+    border-style: solid;
+    border-color: black;
+    border-width: 0px;
+    height: 450px;
+    width: 280px;
+    margin: 50px 50px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px gray;
+    background-color: white;
+
+}
+.Forest_Card img{
+    height: 150px;
+    width: 280px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+
+}
+.Forest_Card h1{
+    margin-top: -20px;
+}
+.Forest_Card h4{
+    margin: -08px 10px;
+    color:black;
+    opacity: 0.8;
+}
+.Footer h5{
+    margin-left: 0px;
+    margin-top: 10px
+}
+.First_Footer{
+    margin:40px;
+}
+.Forest_Card .Footer{
+    display: flex;
+    margin-top: 20px;
+    background-color:green;
+    height: 96px;
+    border-bottom-left-radius:  20px;
+    border-bottom-right-radius:  20px;
+    justify-content: center;
+    border-top: 50px;
+    margin-top: 45px;
+}
+.Second_Footer{
+    margin:40px;
+    margin-left: -10px;
+}
+.Third_Footer{
+    margin:40px 30px;
+    margin-left: -10px;
+}
+.Footer h4,h5{
+    color: white;
+}
